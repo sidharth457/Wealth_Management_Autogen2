@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Logs and outputs
+logs/
+outputs/
+reports/
+
+# Sensitive files
+.env
+
+# Data files (optional - keep if you want data pushed)
+# *.csv
